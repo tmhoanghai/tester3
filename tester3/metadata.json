@@ -1,0 +1,6 @@
+{
+  "name": "Independence Group Terminal",
+  "description": "An interactive sidebar and terminal command station for the Independence Group Chess.com club, supporting custom content administration, mock chess events, and AI commands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "Fira Code", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom shadow glowing classes for chess.com sidebar matches */
+.shadow-teal-glow {
+  box-shadow: 0 4px 16px rgba(20, 204, 167, 0.45);
+}
+
+.shadow-gold-heavy {
+  box-shadow: 0 0 25px rgba(245, 158, 11, 0.25);
+}
+
+@keyframes float-p-1 {
+  0% { transform: translateY(0) translateX(0) scale(1); opacity: 0; }
+  50% { opacity: 0.8; }
+  100% { transform: translateY(-40px) translateX(-15px) scale(0.4); opacity: 0; }
+}
+
+@keyframes float-p-2 {
+  0% { transform: translateY(0) translateX(0) scale(0.8); opacity: 0; }
+  50% { opacity: 0.9; }
+  100% { transform: translateY(-50px) translateX(15px) scale(0.3); opacity: 0; }
+}
+
+@keyframes float-p-3 {
+  0% { transform: translateY(0) translateX(0) scale(0.9); opacity: 0; }
+  50% { opacity: 0.7; }
+  100% { transform: translateY(-35px) translateX(10px) scale(0.5); opacity: 0; }
+}
+
+@keyframes border-rainbow {
+  0%, 100% { border-color: rgba(245, 158, 11, 0.4); }
+  50% { border-color: rgba(16, 185, 129, 0.5); }
+}
+
+.animate-border-glow {
+  animation: border-rainbow 6s infinite ease-in-out;
+}
+
+.p-float-1 {
+  animation: float-p-1 3s infinite ease-in-out;
+}
+
+.p-float-2 {
+  animation: float-p-2 2.5s infinite ease-in-out;
+}
+
+.p-float-3 {
+  animation: float-p-3 3.5s infinite ease-in-out;
+}
+
+.chess-bevel {
+  border-top: 1px solid rgba(255, 255, 255, 0.5);
+  border-bottom: 2px solid rgba(0, 0, 0, 0.2);
+}
+
+/* Scrollbar styling for retro terminal */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(30,30,40,0.4);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.15);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255,255,255,0.3);
+}
